@@ -1,5 +1,5 @@
 {
-  "name": "health-check",
+  "name": "dependency-health-check",
   "version": "0.1.0",
   "description": "CLI to inspect npm project dependencies for updates, deprecations, and license health.",
   "bin": {
